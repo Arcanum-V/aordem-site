@@ -452,7 +452,10 @@ h1.marca{font-size:clamp(22px,3.1vw,42px);letter-spacing:.14em}
   <p>Posteriormente, decidiu explorar novos caminhos no empreendedorismo digital.</p>
   <p>Passou pelo marketing digital, dropshipping e Mercado Livre, até direcionar sua atuação ao ecossistema Amazon.</p>
   <p>Ao longo de mais de cinco anos de experiências no ambiente digital, desenvolveu uma compreensão prática dos desafios enfrentados por quem constrói e administra negócios em marketplaces.</p>
+  <p>Além de sua experiência prática como seller, Mr. V possui formação especializada VA PRO Amazon (Virtual Assistant de nível profissional avançado), voltada à gestão estratégica de contas, ao desempenho comercial e à estruturação de operações dentro do marketplace.</p>
+  <p>Sua trajetória também é marcada por uma ampla experiência com inteligência artificial, construída muito antes da atual popularização da tecnologia. Com formação em IA Product Manager, direciona seus conhecimentos ao desenvolvimento de sistemas de inteligência, análise de dados, automação de processos e suporte estratégico à tomada de decisões.</p>
   <p>Sua trajetória reúne experiências profissionais, aprendizado técnico, decisões empreendedoras, conquistas e dificuldades operacionais.</p>
+  <p>A convergência entre experiência operacional, formação especializada, visão empresarial e inteligência tecnológica permitiu desenvolver uma compreensão mais abrangente dos desafios enfrentados pelos sellers, considerando não apenas o desempenho comercial, mas também a proteção do capital, a sustentabilidade empresarial, a previsibilidade operacional e a redução da sobrecarga de trabalho.</p>
   <p>Foi dessa combinação que surgiu uma convicção:</p>
   <p class="dest" style="font-size:22px;max-width:40ch">O conhecimento necessário para construir uma operação sustentável vai muito além das técnicas utilizadas para gerar vendas.</p>
   <p>A identidade do Arquiteto da Operação representa essa maneira de compreender os negócios: observar estruturas, reconhecer relações, identificar fragilidades e desenvolver caminhos de evolução.</p>
@@ -515,10 +518,9 @@ h1.marca{font-size:clamp(22px,3.1vw,42px);letter-spacing:.14em}
       </select>
     </label>
     <label>Conte um pouco sobre o seu momento<textarea name="momento"></textarea></label>
-    <label class="check"><input type="checkbox" name="aceite" required><span>Li a <a href="/privacidade.html">Política de Privacidade</a> e autorizo o uso destes dados para registrar o meu interesse e entrar em contato comigo sobre ele.</span></label>
-    <label class="check"><input type="checkbox" name="aceite_conteudo" value="1"><span>Quero receber por e-mail e WhatsApp conteúdos educativos, novidades, convites e ofertas da ORDEM e de soluções do ecossistema ARQON, incluindo o ARCANUM. Sei que posso cancelar a qualquer momento.</span></label>
-    <label class="check"><input type="checkbox" name="aceite_anuncios" value="1"><span>Autorizo a utilização do meu e-mail e telefone para criação de públicos personalizados e publicidade direcionada em plataformas como Meta Ads e Google Ads, conforme a Política de Privacidade.</span></label>
+    <label class="check"><input type="checkbox" name="aceite" required><span>Li e concordo com a <a href="/privacidade.html">Política de Privacidade</a>.</span></label>
 <div><button class="btn" type="submit">Registrar interesse</button></div>
+    <p style="font-size:14px;color:var(--muted);margin:14px 0 0">Depois de enviar, você receberá um e-mail de confirmação. Se ele não aparecer na caixa de entrada, verifique também a caixa de spam ou a lixeira.</p>
     <p style="font-size:14px;color:var(--muted);margin:0">Enquanto isso, acompanhe o conteúdo educativo da ORDEM no <a href="https://www.instagram.com/aordem.mrv" target="_blank" rel="noopener" style="color:var(--gold)">Instagram</a> e no <a href="https://www.youtube.com/@aordemrv" target="_blank" rel="noopener" style="color:var(--gold)">YouTube</a>.</p>
     <div class="msg" id="msg" role="status"></div>
   </form></div>
@@ -574,7 +576,7 @@ var tr=$("#trilha");
 $$("[data-trilha]").forEach(function(b){b.addEventListener("click",function(){tr.scrollBy({left:parseInt(b.getAttribute("data-trilha"),10)*310,behavior:"smooth"})})});
 /* retorno do formulário */
 var q=new URLSearchParams(location.search),m=$("#msg");
-if(m){if(q.get("enviado")==="1")m.textContent="Recebemos o seu interesse. Entraremos em contato pelos dados que você informou.";
+if(m){if(q.get("enviado")==="1")m.textContent="Recebemos o seu interesse. Entraremos em contato pelos dados que você informou. Se o e-mail de confirmação não chegar, verifique também a caixa de spam ou a lixeira.";
 else if(q.get("erro")==="dados")m.textContent="Confira os campos: nome, e-mail, WhatsApp com DDD e a autorização são obrigatórios.";
 else if(q.get("erro")==="limite")m.textContent="Muitos envios deste endereço. Tente novamente mais tarde."}
 })();
