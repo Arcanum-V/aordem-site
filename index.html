@@ -520,7 +520,7 @@ h1.marca{font-size:clamp(22px,3.1vw,42px);letter-spacing:.14em}
     <label>Conte um pouco sobre o seu momento<textarea name="momento"></textarea></label>
     <label class="check"><input type="checkbox" name="aceite" required><span>Li e concordo com a <a href="/privacidade.html">Política de Privacidade</a>.</span></label>
 <div><button class="btn" type="submit">Registrar interesse</button></div>
-    <p style="font-size:14px;color:var(--muted);margin:14px 0 0">Depois de enviar, você receberá um e-mail de confirmação. Se ele não aparecer na caixa de entrada, verifique também a caixa de spam ou a lixeira.</p>
+    <p style="font-size:14px;color:var(--muted);margin:14px 0 0">Depois de enviar, você receberá um e-mail de confirmação. Se ele não aparecer na caixa de entrada, verifique também as abas Promoções e Spam do seu e-mail.</p>
     <p style="font-size:14px;color:var(--muted);margin:0">Enquanto isso, acompanhe o conteúdo educativo da ORDEM no <a href="https://www.instagram.com/aordem.mrv" target="_blank" rel="noopener" style="color:var(--gold)">Instagram</a> e no <a href="https://www.youtube.com/@aordemrv" target="_blank" rel="noopener" style="color:var(--gold)">YouTube</a>.</p>
     <div class="msg" id="msg" role="status"></div>
   </form></div>
@@ -576,7 +576,7 @@ var tr=$("#trilha");
 $$("[data-trilha]").forEach(function(b){b.addEventListener("click",function(){tr.scrollBy({left:parseInt(b.getAttribute("data-trilha"),10)*310,behavior:"smooth"})})});
 /* retorno do formulário */
 var q=new URLSearchParams(location.search),m=$("#msg");
-if(m){if(q.get("enviado")==="1")m.textContent="Recebemos o seu interesse. Entraremos em contato pelos dados que você informou. Se o e-mail de confirmação não chegar, verifique também a caixa de spam ou a lixeira.";
+if(m){if(q.get("enviado")==="1")m.textContent="Recebemos o seu interesse. Entraremos em contato pelos dados que você informou. Se o e-mail de confirmação não chegar, verifique também as abas Promoções e Spam do seu e-mail.";
 else if(q.get("erro")==="dados")m.textContent="Confira os campos: nome, e-mail, WhatsApp com DDD e a autorização são obrigatórios.";
 else if(q.get("erro")==="limite")m.textContent="Muitos envios deste endereço. Tente novamente mais tarde."}
 })();
